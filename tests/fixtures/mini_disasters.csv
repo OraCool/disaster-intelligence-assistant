@@ -1,0 +1,21 @@
+Year,Disaster Type,Disaster Subtype,Country,Region,Continent,Total Deaths,No Injured,No Affected,Total Affected,Total Damages ('000 US$),Start Year,Start Month,Start Day
+2001,Earthquake,Ground movement,India,Southern Asia,Asia,20005,166836,6321812,6488648,2623000,2001,1,26
+2003,Earthquake,Ground movement,Iran,Western Asia,Asia,26796,30000,267628,297628,500000,2003,12,26
+2004,Earthquake,Tsunami,Indonesia,South-Eastern Asia,Asia,165708,0,532898,532898,4451600,2004,12,26
+2005,Earthquake,Ground movement,Pakistan,Southern Asia,Asia,73338,128304,5128000,5256304,5200000,2005,10,8
+2008,Earthquake,Ground movement,China,Eastern Asia,Asia,87476,374176,45976596,46350772,85000000,2008,5,12
+2010,Earthquake,Ground movement,Haiti,Caribbean,Americas,222570,300000,3400000,3700000,8000000,2010,1,12
+2011,Earthquake,Tsunami,Japan,Eastern Asia,Asia,19846,5314,452605,457919,210000000,2011,3,11
+2015,Earthquake,Ground movement,Nepal,Southern Asia,Asia,8831,22300,5621770,5644070,5174000,2015,4,25
+2000,Flood,Riverine flood,India,Southern Asia,Asia,1290,0,4250000,4250000,1180000,2000,7,15
+2004,Flood,Riverine flood,Bangladesh,Southern Asia,Asia,747,0,36000000,36000000,2200000,2004,7,1
+2010,Flood,Riverine flood,Pakistan,Southern Asia,Asia,1985,2946,20000000,20002946,9500000,2010,7,28
+2013,Flood,Flash flood,India,Southern Asia,Asia,6054,0,500000,500000,1100000,2013,6,14
+2017,Flood,Riverine flood,Bangladesh,Southern Asia,Asia,134,0,8500000,8500000,300000,2017,8,10
+2005,Storm,Tropical cyclone,United States,Northern America,Americas,1833,0,500000,500000,125000000,2005,8,25
+2008,Storm,Tropical cyclone,Myanmar,South-Eastern Asia,Asia,138366,1500,2420000,2421500,4000000,2008,5,2
+2013,Storm,Tropical cyclone,Philippines (the),South-Eastern Asia,Asia,7354,28689,16100000,16128689,10000000,2013,11,8
+2017,Storm,Tropical cyclone,United States,Northern America,Americas,107,0,1500000,1500000,125000000,2017,8,25
+2019,Storm,Tropical cyclone,Bahamas,Caribbean,Americas,84,0,29472,29472,3400000,2019,9,1
+2018,Drought,Drought,Kenya,Eastern Africa,Africa,0,0,2400000,2400000,0,2018,1,1
+2020,Wildfire,Forest fire,Australia,Australia and New Zealand,Oceania,34,0,65000,65000,4500000,2020,1,1

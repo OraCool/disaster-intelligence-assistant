@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Environments
+venv/
+.venv/
+env/
+.env
+
+# Data (downloaded / generated artefacts)
+data/csv/
+data/chroma/
+
+# Embedding model cache (downloaded by chromadb's DefaultEmbeddingFunction)
+.cache/
+
+# Editor / tool state (not project config)
+.claude/
+.cursor/
+.idea/
+.vscode/settings.json
+
+# OS
+.DS_Store
+Thumbs.db
